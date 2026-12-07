@@ -51,3 +51,4 @@ This project is an end-to-end analysis of a 100,000-record marketing campaign da
 Claude AI
 
 ## Excel File
+- <a href = "https://github.com/goddy201/Nova-mart-Marketing-Analytics/blob/main/NovaMart_Excel_Dashboard.xlsx"> File</a>
